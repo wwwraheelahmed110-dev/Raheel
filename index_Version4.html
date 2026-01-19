@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saqlain Boys Hostel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.png" alt="Saqlain Boys Hostel لوگو" class="logo" />
+        <span class="title">Saqlain Boys Hostel</span>
+      </div>
+      <button id="menu-toggle" class="menu-toggle" aria-label="مینو">☰</button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#home">ہوم</a>
+        <a href="#about">اباؤٹ</a>
+        <a href="#rooms">رومز</a>
+        <a href="#gallery">گیلری</a>
+        <a href="#contact">رابطہ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <img src="images/poster.jpg" alt="Saqlain Boys Hostel poster" class="hero-poster" />
+        <h1>خوش آمدید — Saqlain Boys Hostel</h1>
+        <p>صاف ستھرا ماحول، محفوظ رہائش اور آسان سہولیات۔ طالب علموں اور ملازمین کے لیے بہترین انتخاب۔</p>
+        <div class="hero-ctas">
+          <a class="btn" href="#rooms">کمرے دیکھیں</a>
+          <a class="btn ghost" href="https://wa.me/923233076211" target="_blank" rel="noopener">WhatsApp: 0323-3076211</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>ہاسٹل کے بارے میں</h2>
+      <p>Saqlain Boys Hostel — صاف ستھرا ماحول، 24 گھنٹے بجلی، محفوظ سیکیورٹی اور بہترین میس۔</p>
+      <ul class="features">
+        <li>24/7 سیکیورٹی</li>
+        <li>بجلی مستقل</li>
+        <li>بہترین میس (کھانا)</li>
+        <li>فاسٹ وائی فائی اور مطالعہ جگہ</li>
+      </ul>
+    </section>
+
+    <section id="rooms" class="container rooms">
+      <h2>رومز اور ریٹس</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Single Room</h3>
+          <p>پرائیویسی کے لیے بہترین — اٹیچ باتھ، بیڈ، اور ڈیسک۔</p>
+          <p class="price">Rs. <span>---</span>/مہینہ</p>
+        </div>
+        <div class="card">
+          <h3>Double Sharing</h3>
+          <p>دو افراد کے لیے آرام دہ اور معقول قیمت۔</p>
+          <p class="price">Rs. <span>---</span>/مہینہ</p>
+        </div>
+        <div class="card">
+          <h3>Triple Sharing</h3>
+          <p>بجٹ فرینڈلی آپشن۔</p>
+          <p class="price">Rs. <span>---</span>/مہینہ</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="container gallery">
+      <h2>گیلری</h2>
+      <div class="grid">
+        <img src="images/poster.jpg" alt="Hostel poster" class="thumb" />
+      </div>
+      <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button id="lb-close" class="lb-close" aria-label="بند کریں">×</button>
+        <img id="lb-img" src="" alt="" />
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>رابطہ کریں</h2>
+      <div class="contact-grid">
+        <div class="contact-details">
+          <p><strong>پتہ:</strong> CHANDIA MOR, NEAR SAFCO BANK, KHAIRPUR MIR'S</p>
+          <p><strong>فون / WhatsApp (Admin):</strong></p>
+          <ul class="contact-list">
+            <li><a href="tel:+923233076211">0323-3076211</a> — Call & WhatsApp</li>
+            <li><a href="tel:+923203708075">0320-3708075</a> — Call</li>
+          </ul>
+          <p><strong>ایڈمن:</strong> Raheel</p>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <label for="name">نام</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="emailf">ای میل</label>
+          <input id="emailf" name="email" type="email" />
+
+          <label for="message">پیغام</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn">ارسال کریں</button>
+        </form>
+      </div>
+      <p class="note">فارم ابھی فرنٹ اینڈ ہے — میں چاہوں تو اسے WhatsApp API یا Formspree/Email سے جوڑ دوں گا۔</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> Saqlain Boys Hostel — تمام حقوق محفوظ</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
